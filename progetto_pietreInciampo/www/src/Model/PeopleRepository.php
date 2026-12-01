@@ -1,5 +1,6 @@
 <?php
 
+namespace Model;
 
 class PeopleRepository
 {
@@ -10,9 +11,9 @@ class PeopleRepository
                 'nome' => 'Giacomo',
                 'cognome' => 'Mottinelli',
                 'professione' => 'Politico',
-                'anno_nascita' => 1927,
-                'anno_deportazione' => 1944,
-                'data_assassinio' => 4/5/1945,
+                'anno_nascita' => '1927',
+                'anno_deportazione' => '1944',
+                'data_assassinio' => '4/5/1945',
                 'locazione_campo' => 'Mauthausen Gusen',
 
                 'immagine_cielo' => 'Giacomo_Mottinelli_cielo.jpg',
@@ -27,9 +28,9 @@ class PeopleRepository
                 'nome' => 'Pierino Franco',
                 'cognome' => 'Silli',
                 'professione' => 'Militare',
-                'anno_nascita' => 1922,
-                'data_arresto' => 9/9/1943,
-                'data_assassinio' => 19/4/1945,
+                'anno_nascita' => '1922',
+                'data_arresto' => '9/9/1943',
+                'data_assassinio' => '19/4/1945',
                 'locazione_campo' => 'Pelplin',
 
                 'immagine_cielo' => 'Pierino_Franco_Silli_cielo.jpg',
