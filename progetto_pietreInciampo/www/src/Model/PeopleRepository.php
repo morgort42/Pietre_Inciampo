@@ -9,12 +9,12 @@ class PeopleRepository
             '1' => [
                 'nome' => 'Giacomo',
                 'cognome' => 'Mottinelli',
-                'nazionalita' => 'Italiano',
                 'professione' => 'Politico',
                 'anno_nascita' => 1927,
                 'anno_deportazione' => 1944,
                 'data_assassinio' => 4/5/1945,
                 'locazione_campo' => 'Mauthausen Gusen',
+
                 'immagine_cielo' => 'Giacomo_Mottinelli_cielo.jpg',
                 'immagine_frontale' => 'Giacomo_Mottinelli_frontale.jpg',
                 'immagine_pietra' => 'Giacomo_Mottinelli_pietra.jpg',
@@ -24,10 +24,20 @@ class PeopleRepository
 
             ],
             '2' => [
-                'nome' => 'Ada',
-                'cognome' => 'Lovelace',
-                'nazionalita' => 'Inglese',
-                'anno_nascita' => 1815,
+                'nome' => 'Pierino Franco',
+                'cognome' => 'Silli',
+                'professione' => 'Militare',
+                'anno_nascita' => 1922,
+                'data_arresto' => 9/9/1943,
+                'data_assassinio' => 19/4/1945,
+                'locazione_campo' => 'Pelplin',
+
+                'immagine_cielo' => 'Pierino_Franco_Silli_cielo.jpg',
+                'immagine_frontale' => 'Pierino_Franco_Silli_frontale.jpg',
+                'immagine_pietra' => 'Pierino_Franco_Silli_pietra.jpg',
+                'descrizione_immagine_cielo' => 'Immagine luogo abitazione dal basso',
+                'descrizione_immagine_frontale' => 'Immagine luogo abitazione frontale',
+                'descrizione_immagine_pietra' => 'Immagine della pietra d\'inciampo dedicata all\' internato militare',
             ],
         ];
     }
