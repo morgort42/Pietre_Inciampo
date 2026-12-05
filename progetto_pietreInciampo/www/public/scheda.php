@@ -12,4 +12,5 @@ echo $template->render('scheda',
         'titolo' => 'Deportati Bresciani',
         'persona' => $persona,
     ]
+
 );
