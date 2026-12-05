@@ -12,7 +12,7 @@ class PeopleRepository
                 'cognome' => 'Mottinelli',
                 'professione' => 'Politico',
                 'anno_nascita' => '1927',
-                'anno_deportazione' => '1944',
+                'data_deportazione' => '1944',
                 'data_assassinio' => '4/5/1945',
                 'locazione_campo' => 'Mauthausen Gusen',
 
@@ -29,7 +29,7 @@ class PeopleRepository
                 'cognome' => 'Silli',
                 'professione' => 'Militare',
                 'anno_nascita' => '1922',
-                'data_arresto' => '9/9/1943',
+                'data_deportazione' => '9/9/1943',
                 'data_assassinio' => '19/4/1945',
                 'locazione_campo' => 'Pelplin',
 
