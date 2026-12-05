@@ -10,7 +10,7 @@ class PeopleRepository
             '1' => [
                 'nome' => 'Giacomo',
                 'cognome' => 'Mottinelli',
-                'professione' => 'Politico',
+                'professione' => 'politico',
                 'anno_nascita' => '1927',
                 'data_deportazione' => '1944',
                 'data_assassinio' => '4/5/1945',
@@ -27,9 +27,9 @@ class PeopleRepository
             '2' => [
                 'nome' => 'Pierino Franco',
                 'cognome' => 'Silli',
-                'professione' => 'Militare',
+                'professione' => 'militare',
                 'anno_nascita' => '1922',
-                'data_deportazione' => '9/9/1943',
+                'data_deportazione' => '1943',
                 'data_assassinio' => '19/4/1945',
                 'locazione_campo' => 'Pelplin',
 
