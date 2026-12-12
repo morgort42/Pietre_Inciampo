@@ -29,7 +29,7 @@ class PeopleRepository
                 'cognome' => 'Silli',
                 'professione' => 'militare',
                 'anno_nascita' => '1922',
-                'data_deportazione' => '1943',
+                'data_deportazione' => '9/9/1943',
                 'data_assassinio' => '19/4/1945',
                 'locazione_campo' => 'Pelplin',
 
