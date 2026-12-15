@@ -11,7 +11,7 @@
         <p>Il signor <?= $persona['cognome'].' '.$persona['nome'] ?> nato nel <?= $persona['anno_nascita'] ?> svolgeva la professione di <?= $persona['professione'] ?> e venne deportato a <?= $persona['locazione_campo'] ?> <?= strlen($persona['data_deportazione'])<=4 ? 'nel ' : 'il ' ?> <?= $persona['data_deportazione'] ?> dove morì il <?= $persona['data_assassinio'] ?>.</p>
         <img src="img/<?= $persona['immagine_frontale'] ?>" alt="<?= $persona['descrizione_immagine_frontale'] ?>" height="300">
         <img src="img/<?= $persona['immagine_cielo'] ?>" alt="<?= $persona['descrizione_immagine_cielo'] ?>" height="300">
-        <p>Nelle seguenti fotografie sono presenti la casa del deportato e il cielo visibile dal balcone della sua casa</p>
+        <p>Nelle seguenti fotografie sono presenti la casa del deportato e il cielo visibile dal balcone della sua abitazione</p>
 
     </div>
 
