@@ -12,7 +12,9 @@
         <img src="img/<?= $persona['immagine_frontale'] ?>" alt="<?= $persona['descrizione_immagine_frontale'] ?>" height="300">
         <img src="img/<?= $persona['immagine_cielo'] ?>" alt="<?= $persona['descrizione_immagine_cielo'] ?>" height="300">
         <p>Nelle seguenti fotografie sono presenti la casa del deportato e il cielo visibile dal balcone della sua abitazione</p>
-
+    </div>
+    <div>
+        <img src="img/<?= $persona['immagine_campo'] ?>" alt="<?= $persona['descrizione_immagine_pietra'] ?>" height="300">
     </div>
 
     <form action="schede.php">
